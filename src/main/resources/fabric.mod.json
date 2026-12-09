@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "weild",
+  "version": "${version}",
+  "name": "Weild",
+  "description": "Weild — visual client mod with a clean menu (Right Shift).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.weild.WeildClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
